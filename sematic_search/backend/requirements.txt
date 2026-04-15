@@ -1,0 +1,16 @@
+Django
+djangorestframework
+mysqlclient
+
+# ML / Embeddings
+sentence-transformers
+torch
+numpy
+
+# Optional (async + scaling)
+celery
+redis
+datasets
+
+# Utilities
+python-dotenv

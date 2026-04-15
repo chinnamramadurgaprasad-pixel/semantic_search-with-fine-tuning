@@ -1,0 +1,398 @@
+[
+  {
+    "title": "Computer Vision",
+    "content": "Computer vision enables machines to interpret visual data from the world, including images and videos. It uses deep learning algorithms to recognize patterns, detect objects, and understand scenes, powering applications like facial recognition, autonomous vehicles, and medical imaging analysis."
+  },
+  {
+    "title": "Natural Language Processing",
+    "content": "Natural Language Processing (NLP) combines computational linguistics with machine learning to help computers understand, interpret, and generate human language. Key applications include sentiment analysis, machine translation, chatbots, text summarization, and named entity recognition from unstructured text data."
+  },
+  {
+    "title": "Reinforcement Learning",
+    "content": "Reinforcement learning is a machine learning paradigm where an agent learns to make decisions by interacting with an environment. Through trial and error, the agent receives rewards or penalties, learning optimal strategies for games, robotics, resource management, and autonomous systems without explicit supervision."
+  },
+  {
+    "title": "Deep Learning Architectures",
+    "content": "Deep learning architectures include convolutional neural networks for image processing, recurrent neural networks for sequential data, and transformers for natural language tasks. These multi-layered networks automatically learn hierarchical features from raw data, achieving state-of-the-art results in AI applications."
+  },
+  {
+    "title": "Transformer Models",
+    "content": "Transformer models revolutionized NLP using self-attention mechanisms to process sequential data without recurrent layers. BERT, GPT, and T5 are popular transformer architectures that capture long-range dependencies, enabling breakthroughs in language understanding, generation, and translation tasks."
+  },
+  {
+    "title": "Generative AI",
+    "content": "Generative AI creates new content including text, images, music, and code using models like GANs, VAEs, and diffusion models. These systems learn underlying patterns from training data to generate realistic, creative outputs, powering tools like DALL-E, ChatGPT, and Midjourney for content creation."
+  },
+  {
+    "title": "Cloud Computing Infrastructure",
+    "content": "Cloud computing provides on-demand access to computing resources, storage, and applications over the internet. Services include IaaS, PaaS, and SaaS models from providers like AWS, Azure, and Google Cloud, enabling scalable, cost-effective deployment of applications without physical hardware management."
+  },
+  {
+    "title": "Database Management Systems",
+    "content": "Database management systems organize, store, and retrieve data efficiently. Types include relational databases using SQL, NoSQL databases for unstructured data, and NewSQL for distributed systems. Key concepts include ACID compliance, indexing, query optimization, and data normalization for data integrity."
+  },
+  {
+    "title": "Web Development Frameworks",
+    "content": "Web development frameworks like React, Angular, Vue.js for frontend, and Django, Flask, Spring Boot for backend, provide structured approaches to building web applications. They offer components for routing, state management, API integration, and database connectivity, accelerating development cycles."
+  },
+  {
+    "title": "Cybersecurity Fundamentals",
+    "content": "Cybersecurity protects systems, networks, and data from digital attacks. Core principles include confidentiality, integrity, and availability. Common threats include malware, phishing, DDoS attacks, and ransomware. Defense mechanisms involve encryption, firewalls, intrusion detection, and security awareness training."
+  },
+  {
+    "title": "Blockchain Technology",
+    "content": "Blockchain is a distributed ledger technology recording transactions across multiple computers. Key features include decentralization, immutability, and transparency. Applications extend beyond cryptocurrencies to supply chain tracking, smart contracts, digital identity, and voting systems with enhanced security."
+  },
+  {
+    "title": "Internet of Things",
+    "content": "Internet of Things connects everyday devices to the internet, enabling data collection and remote control. IoT ecosystems include sensors, actuators, gateways, and cloud platforms. Applications span smart homes, industrial automation, healthcare monitoring, and smart cities with real-time analytics."
+  },
+  {
+    "title": "Edge Computing",
+    "content": "Edge computing processes data near the source rather than centralized cloud servers. This reduces latency, bandwidth usage, and improves real-time decision making. Edge devices include routers, gateways, and IoT devices, crucial for autonomous vehicles, industrial IoT, and augmented reality applications."
+  },
+  {
+    "title": "DevOps Practices",
+    "content": "DevOps combines development and operations to shorten development lifecycles. Key practices include continuous integration, continuous delivery, infrastructure as code, and automated testing. Tools like Jenkins, Docker, Kubernetes, and Terraform enable faster, more reliable software releases."
+  },
+  {
+    "title": "Microservices Architecture",
+    "content": "Microservices architecture structures applications as loosely coupled, independently deployable services. Each service focuses on specific business capabilities, communicating via APIs. Benefits include scalability, fault isolation, and technology diversity, though challenges include distributed system complexity and data consistency."
+  },
+  {
+    "title": "API Design Principles",
+    "content": "API design principles emphasize simplicity, consistency, and predictability. RESTful APIs use HTTP methods and status codes, while GraphQL provides flexible queries. Best practices include versioning, proper error handling, rate limiting, authentication, and comprehensive documentation for developer experience."
+  },
+  {
+    "title": "Software Testing Strategies",
+    "content": "Software testing strategies include unit testing, integration testing, system testing, and acceptance testing. Automated testing frameworks like JUnit, PyTest, and Selenium enable continuous testing. Test-driven development and behavior-driven development improve code quality and reduce defects."
+  },
+  {
+    "title": "Agile Methodology",
+    "content": "Agile methodology emphasizes iterative development, collaboration, and customer feedback. Frameworks include Scrum with sprints and stand-ups, Kanban for continuous flow, and Extreme Programming. Principles focus on responding to change, delivering working software frequently, and cross-functional teams."
+  },
+  {
+    "title": "Data Science Process",
+    "content": "Data science process includes data collection, cleaning, exploration, modeling, and deployment. CRISP-DM is a standard methodology. Key activities involve statistical analysis, feature engineering, model selection, validation, and communicating insights through visualization and storytelling."
+  },
+  {
+    "title": "Big Data Technologies",
+    "content": "Big data technologies handle massive, diverse datasets. Hadoop ecosystem includes HDFS for storage and MapReduce for processing. Apache Spark provides in-memory processing for faster analytics. Other tools include Kafka for streaming, Hive for querying, and Cassandra for distributed databases."
+  },
+  {
+    "title": "Data Visualization Techniques",
+    "content": "Data visualization techniques transform data into graphical representations for insight discovery. Common charts include bar, line, scatter plots, and heatmaps. Tools like Tableau, Power BI, and D3.js create interactive dashboards. Principles include choosing appropriate visual encodings and avoiding misleading representations."
+  },
+  {
+    "title": "Statistical Learning Theory",
+    "content": "Statistical learning theory provides mathematical foundations for machine learning. Concepts include bias-variance tradeoff, regularization, and model selection. Theoretical frameworks cover PAC learning, VC dimension, and empirical risk minimization, guiding algorithm design and performance guarantees."
+  },
+  {
+    "title": "Optimization Algorithms",
+    "content": "Optimization algorithms find minimum or maximum of functions. Gradient descent variants include SGD, Adam, and RMSprop for deep learning. Convex optimization handles linear and quadratic programming. Metaheuristics like genetic algorithms and simulated annealing solve complex, non-convex problems."
+  },
+  {
+    "title": "Dimensionality Reduction",
+    "content": "Dimensionality reduction techniques reduce feature count while preserving information. Principal Component Analysis finds orthogonal components. t-SNE and UMAP visualize high-dimensional data. Autoencoders learn non-linear reductions. Benefits include visualization, noise reduction, and improved model performance."
+  },
+  {
+    "title": "Clustering Algorithms",
+    "content": "Clustering algorithms group similar data points without labels. K-means partitions into spherical clusters. Hierarchical clustering builds dendrograms. DBSCAN identifies arbitrary shapes and outliers. Gaussian mixture models provide soft assignments. Applications include customer segmentation and image compression."
+  },
+  {
+    "title": "Classification Models",
+    "content": "Classification models predict categorical labels. Logistic regression provides probability estimates. Decision trees offer interpretable rules. Random forests and gradient boosting achieve high accuracy. Support vector machines find optimal hyperplanes. Neural networks learn complex decision boundaries."
+  },
+  {
+    "title": "Regression Analysis",
+    "content": "Regression analysis models relationships between variables. Linear regression fits straight lines. Polynomial regression captures curves. Ridge and Lasso regression add regularization for feature selection. Time series regression handles temporal dependencies. Evaluation uses R-squared and residual analysis."
+  },
+  {
+    "title": "Ensemble Methods",
+    "content": "Ensemble methods combine multiple models for better performance. Bagging reduces variance through bootstrap aggregation, as in random forests. Boosting sequentially corrects errors, used in AdaBoost and XGBoost. Stacking trains a meta-model on base model predictions for improved accuracy."
+  },
+  {
+    "title": "Neural Network Training",
+    "content": "Neural network training involves backpropagation and gradient descent. Challenges include vanishing gradients, overfitting, and local minima. Techniques like batch normalization, dropout, and learning rate scheduling improve convergence. Transfer learning and fine-tuning adapt pre-trained networks to new tasks."
+  },
+  {
+    "title": "Model Evaluation Metrics",
+    "content": "Model evaluation metrics assess performance for different tasks. Classification metrics include accuracy, precision, recall, F1-score, and AUC-ROC. Regression metrics include MAE, MSE, RMSE, and R-squared. Clustering uses silhouette score and Davies-Bouldin index. Proper metric selection depends on business goals."
+  },
+  {
+    "title": "Feature Engineering",
+    "content": "Feature engineering creates informative predictors from raw data. Techniques include handling missing values, encoding categorical variables, scaling numerical features, and creating interaction terms. Feature selection methods filter, wrapper, and embedded approaches identify relevant features, improving model performance and interpretability."
+  },
+  {
+    "title": "Time Series Analysis",
+    "content": "Time series analysis examines data points collected over time. Components include trend, seasonality, and noise. Models include ARIMA, exponential smoothing, and Prophet. Applications include financial forecasting, demand prediction, and anomaly detection. Stationarity and autocorrelation are key concepts."
+  },
+  {
+    "title": "Recommendation Systems",
+    "content": "Recommendation systems suggest items to users based on preferences. Collaborative filtering uses user-item interactions. Content-based filtering uses item features. Hybrid approaches combine multiple methods. Matrix factorization techniques like SVD power many systems. Evaluation uses precision, recall, and ranking metrics."
+  },
+  {
+    "title": "Anomaly Detection",
+    "content": "Anomaly detection identifies rare patterns deviating from normal behavior. Statistical methods use z-scores and IQR. Machine learning approaches include isolation forests, one-class SVM, and autoencoders. Applications include fraud detection, system monitoring, and quality control in manufacturing processes."
+  },
+  {
+    "title": "Text Mining Techniques",
+    "content": "Text mining extracts insights from unstructured text. Techniques include tokenization, stemming, and lemmatization for preprocessing. Topic modeling discovers latent themes using LDA. Sentiment analysis determines emotional tone. Named entity recognition identifies people, organizations, and locations in text."
+  },
+  {
+    "title": "Speech Recognition",
+    "content": "Speech recognition converts spoken language to text. Systems use acoustic models for sound processing, language models for grammar, and pronunciation dictionaries. Deep learning approaches including RNNs and transformers achieve high accuracy. Applications include virtual assistants, transcription services, and voice commands."
+  },
+  {
+    "title": "Image Segmentation",
+    "content": "Image segmentation partitions images into meaningful regions. Semantic segmentation classifies each pixel into categories. Instance segmentation distinguishes individual objects. Architectures like U-Net, Mask R-CNN, and DeepLab achieve state-of-the-art results. Applications include medical imaging, autonomous driving, and photo editing."
+  },
+  {
+    "title": "Object Detection",
+    "content": "Object detection identifies and localizes objects in images. Two-stage detectors like Faster R-CNN propose regions then classify. One-stage detectors like YOLO and SSD predict directly for speed. Key challenges include handling scale variation, occlusion, and real-time performance for applications like surveillance and robotics."
+  },
+  {
+    "title": "Face Recognition Systems",
+    "content": "Face recognition systems identify or verify individuals from images. Pipeline includes face detection, alignment, feature extraction, and matching. Deep learning models like FaceNet and ArcFace learn discriminative embeddings. Applications include security systems, smartphone unlock, and photo organization with privacy considerations."
+  },
+  {
+    "title": "Medical Image Analysis",
+    "content": "Medical image analysis applies computer vision to healthcare. Tasks include disease detection, organ segmentation, and tumor classification. Modalities include X-ray, MRI, CT, and ultrasound. Deep learning models assist radiologists by identifying abnormalities, measuring structures, and predicting patient outcomes from medical images."
+  },
+  {
+    "title": "Autonomous Vehicles",
+    "content": "Autonomous vehicles use sensors, cameras, and AI for self-driving. Perception systems detect lanes, vehicles, pedestrians, and traffic signs. Planning algorithms determine safe trajectories. Control systems execute steering, braking, and acceleration. Challenges include adverse weather, ethical decisions, and regulatory compliance for safe deployment."
+  },
+  {
+    "title": "Robotics Control Systems",
+    "content": "Robotics control systems manage robot movement and interaction. Classical control uses PID controllers for feedback. Modern approaches incorporate reinforcement learning and computer vision for adaptive behavior. Applications include industrial automation, surgical robots, and service robots, with challenges in manipulation and navigation."
+  },
+  {
+    "title": "Graph Neural Networks",
+    "content": "Graph neural networks process graph-structured data through message passing. Node-level tasks include node classification. Edge-level tasks include link prediction. Graph-level tasks include graph classification. Architectures include GCN, GraphSAGE, and GAT. Applications include social networks, molecular graphs, and knowledge graphs."
+  },
+  {
+    "title": "Knowledge Graphs",
+    "content": "Knowledge graphs represent information as entities connected by relationships. They enable reasoning, question answering, and recommendation. Construction involves entity extraction, relationship discovery, and ontology design. Querying uses SPARQL or graph traversal. Applications include search engines, virtual assistants, and data integration."
+  },
+  {
+    "title": "Explainable AI",
+    "content": "Explainable AI makes model decisions interpretable to humans. Local methods explain individual predictions using LIME or SHAP. Global methods reveal overall model behavior through feature importance or decision trees. Counterfactual explanations show minimal changes to alter outcomes. Important for healthcare, finance, and legal applications requiring transparency."
+  },
+  {
+    "title": "Federated Learning",
+    "content": "Federated learning trains models across decentralized devices without sharing raw data. Clients train locally, sending only model updates to a central server. Aggregation methods like FedAvg combine updates. Benefits include privacy preservation and reduced communication. Applications include mobile keyboard prediction and healthcare data collaboration."
+  },
+  {
+    "title": "Few-Shot Learning",
+    "content": "Few-shot learning enables models to learn from minimal examples. Meta-learning approaches learn to learn across tasks. Metric learning methods compare query examples to support sets. Data augmentation generates synthetic examples. Applications include rare species classification, personalized recommendations, and quick adaptation to new domains."
+  },
+  {
+    "title": "Active Learning Strategies",
+    "content": "Active learning reduces labeling costs by selecting informative examples. Uncertainty sampling queries predictions with lowest confidence. Query-by-committee uses model disagreement. Expected model change selects examples maximizing impact. Applications include medical image annotation, text classification, and any domain with expensive labeling."
+  },
+  {
+    "title": "Semi-Supervised Learning",
+    "content": "Semi-supervised learning combines labeled and unlabeled data for training. Self-training uses model predictions on unlabeled data as pseudo-labels. Consistency regularization enforces prediction stability under perturbations. Graph-based methods propagate labels through similarity graphs. Useful when labeling is expensive but unlabeled data is abundant."
+  },
+  {
+    "title": "Multi-Task Learning",
+    "content": "Multi-task learning trains models on related tasks simultaneously. Hard parameter sharing uses shared hidden layers with task-specific outputs. Soft parameter sharing uses separate models with regularization. Benefits include improved generalization, reduced overfitting, and efficient learning. Applications include autonomous driving perception and natural language understanding."
+  },
+  {
+    "title": "Transfer Learning Applications",
+    "content": "Transfer learning applies knowledge from source to target domains. Fine-tuning adapts pre-trained models with small datasets. Feature extraction uses pre-trained networks as fixed encoders. Domain adaptation handles distribution shifts between source and target. Applications include medical imaging, rare language processing, and cross-lingual transfer."
+  },
+  {
+    "title": "Model Compression Techniques",
+    "content": "Model compression reduces neural network size and computation. Pruning removes unimportant weights or neurons. Quantization reduces numerical precision to 8-bit integers. Knowledge distillation trains smaller student networks from larger teachers. Low-rank factorization approximates weight matrices. Benefits include faster inference and reduced memory for deployment."
+  },
+  {
+    "title": "Neural Architecture Search",
+    "content": "Neural architecture search automates neural network design. Search spaces define possible architectures. Optimization strategies include reinforcement learning, evolutionary algorithms, and gradient-based methods. Efficiency improvements include weight sharing and one-shot models. Discovered architectures like NASNet and EfficientNet outperform human-designed networks."
+  },
+  {
+    "title": "Prompt Engineering",
+    "content": "Prompt engineering designs inputs to guide large language model outputs. Zero-shot prompts give instructions without examples. Few-shot prompts include demonstrations. Chain-of-thought prompts elicit reasoning steps. Techniques include role-playing, formatting constraints, and iterative refinement. Critical for effective LLM application in business and research contexts."
+  },
+  {
+    "title": "Retrieval Augmented Generation",
+    "content": "Retrieval augmented generation combines LLMs with external knowledge retrieval. Systems retrieve relevant documents from a corpus, then generate answers conditioned on retrieved content. Benefits include reduced hallucination, updated knowledge without retraining, and source attribution. Applications include open-domain QA, customer support, and research assistance."
+  },
+  {
+    "title": "Vector Databases",
+    "content": "Vector databases store and search embeddings for similarity. Indexing algorithms include HNSW, IVF, and product quantization. Features include metadata filtering, hybrid search combining vector and keyword, and real-time updates. Popular databases include Pinecone, Weaviate, Milvus, and Qdrant. Essential for semantic search and RAG applications."
+  },
+  {
+    "title": "Semantic Search Engines",
+    "content": "Semantic search engines understand query intent and meaning beyond keywords. They use embedding models to map queries and documents to vector spaces. Cosine similarity finds relevant results. Techniques include query expansion, re-ranking, and hybrid search combining semantic and keyword methods. Applications include enterprise search and e-commerce product discovery."
+  },
+  {
+    "title": "Information Retrieval Evaluation",
+    "content": "Information retrieval evaluation measures search system effectiveness. Precision measures result relevance percentage. Recall measures finding all relevant documents. MAP averages precision across recall levels. NDCG accounts for ranking positions with graded relevance. User-centric metrics include success rate and time to find information."
+  },
+  {
+    "title": "Query Understanding",
+    "content": "Query understanding interprets user search intent. Techniques include query classification by intent type (informational, navigational, transactional). Query reformulation expands or rewrites queries for better retrieval. Spelling correction handles typos. Entity recognition identifies key concepts. Essential for improving search quality and user experience."
+  },
+  {
+    "title": "Document Ranking Algorithms",
+    "content": "Document ranking algorithms order results by relevance. TF-IDF and BM25 use term frequency and inverse document frequency. Learning to rank uses machine learning with features. Neural ranking models use BERT or other transformers for deep relevance matching. Pointwise, pairwise, and listwise approaches differ in optimization objectives."
+  },
+  {
+    "title": "Click-Through Rate Prediction",
+    "content": "Click-through rate prediction estimates probability of user clicks. Features include user history, item attributes, and context. Models include logistic regression, factorization machines, and deep neural networks. Applications include ad placement, recommendation ranking, and search result ordering. Evaluation uses AUC, log loss, and calibration metrics."
+  },
+  {
+    "title": "A/B Testing Framework",
+    "content": "A/B testing compares system variants with live traffic. Random assignment ensures statistical validity. Metrics include conversion rates, engagement, and revenue. Statistical significance testing uses t-tests or Bayesian methods. Considerations include sample size calculation, multiple testing correction, and gradual rollouts for risk management."
+  },
+  {
+    "title": "User Behavior Analytics",
+    "content": "User behavior analytics tracks and analyzes how users interact with systems. Metrics include session duration, bounce rate, and conversion funnels. Clickstream analysis examines navigation patterns. Segmentation groups users by behavior. Applications include product optimization, churn prediction, and personalization through understanding user preferences."
+  },
+  {
+    "title": "Privacy-Preserving Machine Learning",
+    "content": "Privacy-preserving ML protects sensitive data during model training and inference. Differential privacy adds calibrated noise to obscure individual contributions. Homomorphic encryption enables computation on encrypted data. Secure multi-party computation distributes computation across parties. Important for healthcare, finance, and any application handling personal data."
+  },
+  {
+    "title": "Ethical AI Principles",
+    "content": "Ethical AI principles guide responsible system development. Fairness requires avoiding discrimination against groups. Accountability establishes responsibility for outcomes. Transparency enables understanding of system behavior. Privacy protects user data. Safety prevents harm. Governance frameworks ensure compliance with regulations like GDPR and AI Act."
+  },
+  {
+    "title": "Bias Detection in ML",
+    "content": "Bias detection identifies systematic errors disadvantaging certain groups. Demographic parity measures equal outcome rates. Equalized opportunity ensures equal true positive rates. Individual fairness treats similar individuals similarly. Bias sources include training data, feature selection, and model algorithms. Mitigation includes reweighting, adversarial debiasing, and post-processing calibration."
+  },
+  {
+    "title": "ML Model Monitoring",
+    "content": "ML model monitoring tracks production performance over time. Data drift detection identifies input distribution changes. Concept drift detection finds target variable changes. Performance metrics track accuracy, latency, and throughput. Alerting systems notify issues requiring retraining. Tools include Prometheus, Grafana, and specialized ML monitoring platforms for reliability."
+  },
+  {
+    "title": "MLOps Best Practices",
+    "content": "MLOps best practices manage ML lifecycle from development to production. Version control tracks data, code, and models. CI/CD pipelines automate testing and deployment. Feature stores manage feature computation. Model registries catalog versions. Monitoring ensures reliability. Collaboration between data scientists and engineers improves deployment success rates."
+  },
+  {
+    "title": "Data Version Control",
+    "content": "Data version control tracks datasets similarly to code versioning. Tools like DVC, Git LFS, and LakeFS manage large files. Versioning enables reproducibility, rollback, and collaboration. Data lineage tracks transformations from source to model. Essential for auditability, debugging, and compliance in regulated industries like finance and healthcare."
+  },
+  {
+    "title": "Container Orchestration",
+    "content": "Container orchestration manages containerized applications across clusters. Kubernetes automates deployment, scaling, and operations. Key concepts include pods, services, deployments, and ingress. Features include auto-scaling, rolling updates, self-healing, and service discovery. Essential for microservices and cloud-native applications at scale."
+  },
+  {
+    "title": "Serverless Computing",
+    "content": "Serverless computing runs code without server management. Functions as a Service (FaaS) executes code in response to events. Platforms include AWS Lambda, Azure Functions, and Google Cloud Functions. Benefits include auto-scaling, pay-per-execution pricing, and reduced operational overhead. Limitations include cold starts and execution timeouts for complex workloads."
+  },
+  {
+    "title": "Infrastructure as Code",
+    "content": "Infrastructure as Code manages infrastructure through configuration files. Tools like Terraform, AWS CloudFormation, and Pulumi enable declarative provisioning. Benefits include version control, reproducibility, and automation. Concepts include idempotency, drift detection, and state management. Enables DevOps practices and cloud infrastructure management at scale."
+  },
+  {
+    "title": "Continuous Integration",
+    "content": "Continuous integration automatically builds and tests code changes. Developers merge frequently to shared repositories. Automated pipelines run unit tests, integration tests, and code quality checks. Tools include Jenkins, GitHub Actions, GitLab CI, and CircleCI. Benefits include early bug detection, reduced integration problems, and faster feedback cycles."
+  },
+  {
+    "title": "Continuous Delivery",
+    "content": "Continuous delivery automatically deploys code changes to production after passing tests. Extends CI with automated deployment pipelines. Environment progression includes development, staging, and production. Deployment strategies include blue-green, canary, and feature flags. Benefits include reduced deployment risk, faster time to market, and reliable releases."
+  },
+  {
+    "title": "Git Version Control",
+    "content": "Git tracks code changes with distributed version control. Concepts include repositories, commits, branches, and merges. Branching strategies include GitFlow, GitHub Flow, and trunk-based development. Commands manage local and remote operations. Essential for collaboration, code history, and rollback capabilities in software development projects."
+  },
+  {
+    "title": "Code Review Practices",
+    "content": "Code review practices improve code quality through peer inspection. Review checklists cover correctness, style, performance, and security. Tools like GitHub pull requests and Gerrit facilitate discussion. Best practices include keeping changes small, providing constructive feedback, and automated pre-merge checks. Benefits include bug detection and knowledge sharing."
+  },
+  {
+    "title": "Technical Debt Management",
+    "content": "Technical debt management addresses shortcuts in software development. Types include code debt, design debt, and test debt. Metrics include code complexity, test coverage, and debt ratio. Strategies include refactoring, documentation, and automated testing. Balancing feature delivery with debt reduction prevents maintenance problems and slows future development."
+  },
+  {
+    "title": "Software Architecture Patterns",
+    "content": "Software architecture patterns provide reusable solutions for common problems. Layered architecture separates concerns. Event-driven architecture uses asynchronous messages. Microkernel pattern supports extensions. Space-based architecture scales through distributed memory. Pattern selection depends on requirements like scalability, maintainability, and deployment constraints."
+  },
+  {
+    "title": "Design Patterns",
+    "content": "Design patterns solve recurring object-oriented design problems. Creational patterns include Singleton, Factory, and Builder. Structural patterns include Adapter, Decorator, and Proxy. Behavioral patterns include Observer, Strategy, and Command. Patterns improve code reusability, maintainability, and communication among developers familiar with common solutions."
+  },
+  {
+    "title": "REST API Development",
+    "content": "REST API development builds web services following REST principles. Resources are identified by URLs. HTTP methods include GET for retrieval, POST for creation, PUT for replacement, PATCH for update, and DELETE for removal. Statelessness improves scalability. Status codes indicate results. Best practices include versioning, pagination, and HATEOAS for discoverability."
+  },
+  {
+    "title": "GraphQL API Design",
+    "content": "GraphQL API design provides flexible data querying. Clients specify exactly what data they need. Schema defines types, queries, mutations, and subscriptions. Resolvers fetch requested data. Benefits include reduced over-fetching, multiple resources in one request, and strong typing. Challenges include caching complexity and resolver performance optimization."
+  },
+  {
+    "title": "API Security Best Practices",
+    "content": "API security best practices protect against common attacks. Authentication verifies identity using JWT, OAuth2, or API keys. Authorization controls access with roles or policies. Input validation prevents injection attacks. Rate limiting prevents abuse. HTTPS encrypts transport. Security headers add protections. Regular security testing identifies vulnerabilities."
+  },
+  {
+    "title": "Database Indexing Strategies",
+    "content": "Database indexing strategies improve query performance. B-tree indexes support equality and range queries. Hash indexes support equality only. Bitmap indexes work for low-cardinality columns. Composite indexes cover multiple columns. Index selection considers query patterns, write overhead, and maintenance costs. Proper indexing dramatically reduces query execution time."
+  },
+  {
+    "title": "SQL Query Optimization",
+    "content": "SQL query optimization improves database performance. Query execution plans show operations. Index usage avoids full table scans. Join order affects efficiency. Subquery rewriting as JOINs helps. Partitioning splits large tables. Statistics guide optimizer decisions. Tools like EXPLAIN analyze performance. Optimization balances read performance with write overhead."
+  },
+  {
+    "title": "NoSQL Databases",
+    "content": "NoSQL databases handle unstructured and semi-structured data. Document stores like MongoDB store JSON documents. Key-value stores like Redis provide fast lookups. Column-family stores like Cassandra handle wide columns. Graph databases like Neo4j manage relationships. Each type optimizes for specific access patterns and scalability requirements."
+  },
+  {
+    "title": "Redis Caching",
+    "content": "Redis provides in-memory data structure store for caching. Data types include strings, hashes, lists, sets, and sorted sets. Features include persistence, replication, and Lua scripting. Cache strategies include read-through, write-through, and write-behind. Expiration policies manage memory. Used for session storage, rate limiting, and real-time leaderboards."
+  },
+  {
+    "title": "Message Queues",
+    "content": "Message queues enable asynchronous communication between services. RabbitMQ implements AMQP with routing flexibility. Apache Kafka provides durable, partitioned logs for streaming. AWS SQS offers managed queuing. Patterns include publish-subscribe, work queues, and request-reply. Benefits include decoupling, load buffering, and fault tolerance in distributed systems."
+  },
+  {
+    "title": "Event-Driven Architecture",
+    "content": "Event-driven architecture reacts to events from multiple sources. Event producers emit events when state changes. Event consumers process events asynchronously. Event brokers like Kafka route events. Benefits include loose coupling, scalability, and real-time responsiveness. Challenges include eventual consistency, event ordering, and exactly-once processing guarantees."
+  },
+  {
+    "title": "System Design Fundamentals",
+    "content": "System design fundamentals guide building large-scale systems. Requirements include functional and non-functional specifications. Capacity estimation calculates resource needs. Database design chooses storage technology. API design defines interfaces. Load balancing distributes traffic. Caching reduces latency. Key considerations include scalability, reliability, and maintainability."
+  },
+  {
+    "title": "Load Balancing Algorithms",
+    "content": "Load balancing algorithms distribute traffic across servers. Round-robin cycles through servers. Least connections sends to server with fewest active connections. IP hash provides session persistence. Weighted distribution accounts for server capacity. Health checks remove unhealthy servers. Application load balancers understand HTTP, while network load balancers handle TCP/UDP traffic."
+  },
+  {
+    "title": "CDN Configuration",
+    "content": "Content delivery networks accelerate content delivery through edge locations. Caching static assets reduces origin load. Cache control headers manage expiration. Purge operations remove cached content. Dynamic content acceleration optimizes APIs. Security features include DDoS protection and WAF. Providers include CloudFlare, AWS CloudFront, and Akamai for global performance."
+  },
+  {
+    "title": "Disaster Recovery Planning",
+    "content": "Disaster recovery planning ensures business continuity after failures. Recovery Time Objective specifies maximum downtime. Recovery Point Objective defines maximum data loss. Strategies include backup-restore, pilot light, warm standby, and multi-site active-active. Regular testing validates plans. Cloud providers offer region replication and failover capabilities for resilience."
+  },
+  {
+    "title": "Monitoring and Observability",
+    "content": "Monitoring and observability provide system visibility. Metrics measure performance (Prometheus). Logs record events (ELK stack). Traces follow requests (Jaeger). Pillars include metrics, logs, and traces. SLIs measure service levels, SLOs define targets, and SLAs formalize agreements. Alerting notifies anomalies. Dashboards visualize system health and performance trends."
+  },
+  {
+    "title": "Log Aggregation Systems",
+    "content": "Log aggregation systems collect and centralize logs from multiple sources. ELK stack includes Elasticsearch for storage, Logstash for processing, and Kibana for visualization. Splunk offers enterprise log management. Loki integrates with Prometheus. Structured logging (JSON) improves queryability. Benefits include debugging, security auditing, and operational intelligence across distributed systems."
+  },
+  {
+    "title": "Performance Testing",
+    "content": "Performance testing validates system behavior under load. Load testing simulates expected traffic. Stress testing finds breaking points. Soak testing detects memory leaks. Spike testing handles sudden traffic surges. Tools include JMeter, Gatling, and k6. Metrics include response time, throughput, and error rate. Results guide capacity planning and optimization."
+  },
+  {
+    "title": "Chaos Engineering",
+    "content": "Chaos engineering tests system resilience through controlled experiments. Principles include building hypothesis, running experiments in production, and minimizing blast radius. Tools like Chaos Monkey randomly terminate instances. Game days simulate failures. Benefits include identifying weaknesses, building confidence, and improving failure handling. Practices complement traditional testing for distributed systems."
+  },
+  {
+    "title": "Scalability Patterns",
+    "content": "Scalability patterns handle growth in users or data. Horizontal scaling adds more servers. Vertical scaling upgrades existing servers. Sharding partitions data across databases. Caching reduces database load. Asynchronous processing offloads work. Microservices scale independently. Read replicas handle query traffic. Pattern selection depends on workload characteristics and consistency requirements."
+  },
+  {
+    "title": "High Availability Architecture",
+    "content": "High availability architecture minimizes service downtime. Redundancy eliminates single points of failure. Failover automatically switches to backups. Load balancers distribute traffic. Database clustering provides redundancy. Multi-AZ deployment spreads across availability zones. Health checks detect failures. SLA targets define uptime guarantees. Design balances cost against availability requirements."
+  },
+  {
+    "title": "Content Security Policy",
+    "content": "Content Security Policy prevents XSS and data injection attacks. Policy directives control resource loading sources. Script-src restricts JavaScript execution. Style-src controls CSS. Default-src provides fallback. Report-uri sends violation reports. Implementation uses HTTP headers. CSP reduces attack surface but requires careful configuration to avoid breaking legitimate functionality."
+  }
+]
